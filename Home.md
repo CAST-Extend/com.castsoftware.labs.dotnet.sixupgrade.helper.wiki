@@ -133,7 +133,8 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 
 Tool executed successfully-->
 
-
+In the reports tab,
+![Supported](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.dotnet.sixupgrade.helper/main/Capture.JPG)
 
 <a name="expect"></a>
 # What results can you expect?
