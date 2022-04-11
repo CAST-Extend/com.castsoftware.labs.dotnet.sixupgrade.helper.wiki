@@ -40,8 +40,9 @@ Use Cases:
 
 
 PRE REQUISITES:
-1. Install .net core runtime 3.1
-https://dotnet.microsoft.com/en-us/download/dotnet/3.1
+1. Install .net  6
+https://dotnet.microsoft.com/en-us/download/dotnet/6.0
+
 2. Install visual studio
 https://visualstudio.microsoft.com/downloads/
 
