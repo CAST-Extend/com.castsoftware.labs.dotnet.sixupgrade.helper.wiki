@@ -42,7 +42,8 @@ Use Cases:
 PRE REQUISITES:
 1. Install .net core runtime 3.1
 https://dotnet.microsoft.com/en-us/download/dotnet/3.1
-
+2. Install visual studio
+https://visualstudio.microsoft.com/downloads/
 
 
 <a name="situation"></a>
