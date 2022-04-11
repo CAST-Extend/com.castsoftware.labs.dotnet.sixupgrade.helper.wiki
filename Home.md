@@ -37,6 +37,8 @@ Extension is Compatible with AIP Console.
 Use Cases:
 1. Application Discovery for Modernisation Projects.
 
+Extension Generates report with following details
+![Supported](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.dotnet.sixupgrade.helper/main/Capture2.JPG)
 
 
 PRE REQUISITES:
@@ -85,6 +87,10 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 1. Install .net core runtime 6
 
 https://dotnet.microsoft.com/en-us/download/dotnet/6.0
+
+2. Install visual studio
+https://visualstudio.microsoft.com/downloads/
+
 
 <a name="operation"></a>
 # Operation instructions
