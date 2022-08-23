@@ -187,4 +187,4 @@ None
 * Initial version created by Cast Labs Community.
 
 ## Version 1.0.1 Release Notes
-* Initial version created by Cast Labs Community.
+* "Dotnet Six Migration Upgrade Assistant Message" property is saved on the dotnet object.
