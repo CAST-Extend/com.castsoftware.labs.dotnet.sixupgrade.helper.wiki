@@ -41,6 +41,11 @@ Extension Generates report with following details
 ![Supported](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.dotnet.sixupgrade.helper/main/Capture2.JPG)
 
 
+Following properties are added to .net objects.
+dotnetsix_upgrade_assistant_message
+
+This contains Rule ID + Message Description + Start line.
+
 PRE REQUISITES:
 1. Install .net  6
 https://dotnet.microsoft.com/en-us/download/dotnet/6.0
@@ -159,7 +164,9 @@ None
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
-None
+
+![Supported](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.dotnet.sixupgrade.helper/main/Object%20Property.JPG)
+
 <a name="rules"></a>
 ## List of quality rules
 none
@@ -177,4 +184,7 @@ None
 # Release Notes
 
 ## Version 1.0.0 Release Notes
+* Initial version created by Cast Labs Community.
+
+## Version 1.0.1 Release Notes
 * Initial version created by Cast Labs Community.
