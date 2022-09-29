@@ -188,3 +188,6 @@ None
 
 ## Version 1.0.1 Release Notes
 * "Dotnet Six Migration Upgrade Assistant Message" property is saved on the dotnet object.
+
+## Version 1.0.2 Release Notes
+* Fixed a bug
