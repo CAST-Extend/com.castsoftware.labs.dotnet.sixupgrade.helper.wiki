@@ -193,3 +193,5 @@ None
 * Fixed a bug
 ## Version 1.0.3 Release Notes
 * Fixed a bug
+## Version 1.0.4 Release Notes
+* Fixed a bug
