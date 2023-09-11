@@ -197,3 +197,5 @@ None
 * Fixed a bug
 ## Version 1.0.5 Release Notes
 * Extension uses upgrade-assistant 0.4.355802 version.
+## Version 1.0.6 Release Notes
+* fixed a bug.
