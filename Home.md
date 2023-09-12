@@ -199,3 +199,5 @@ None
 * Extension uses upgrade-assistant 0.4.355802 version.
 ## Version 1.0.6 Release Notes
 * fixed a bug on saving the object property.
+## Version 1.0.7 Release Notes
+* fixed a bug on saving the object property.
