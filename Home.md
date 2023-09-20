@@ -201,3 +201,5 @@ None
 * fixed a bug on saving the object property.
 ## Version 1.0.7 Release Notes
 * fixed a bug on saving the object property.
+## Version 1.0.8 Release Notes
+* supports apps analyzed with fast scan
