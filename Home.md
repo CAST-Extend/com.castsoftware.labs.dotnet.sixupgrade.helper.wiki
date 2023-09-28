@@ -217,3 +217,5 @@ None
 * fixed a bug on saving the object property.
 ## Version 1.0.10 Release Notes
 * extension analyzes csproj/vbproj instead of sln since test projects are excluded during DMT process.
+## Version 1.0.11 Release Notes
+Remove debugging statements
