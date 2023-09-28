@@ -53,7 +53,7 @@ https://dotnet.microsoft.com/en-us/download/dotnet/6.0
 2. Install visual studio
 https://visualstudio.microsoft.com/downloads/
 
-
+3. https://web.archive.org/web/20190126163602if_/http://download.microsoft.com/download/3/A/3/3A35179D-5C87-4D0A-91EB-BF5FEDC601A4/sdk/silverlight_sdk.exe
 <a name="situation"></a>
 # In what situation should you install this extension?
 If AIP is used to Application discovery for .net to .net core migration, use this extension as an helper entity.
