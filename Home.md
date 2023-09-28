@@ -53,7 +53,17 @@ https://dotnet.microsoft.com/en-us/download/dotnet/6.0
 2. Install visual studio
 https://visualstudio.microsoft.com/downloads/
 
-3. https://web.archive.org/web/20190126163602if_/http://download.microsoft.com/download/3/A/3/3A35179D-5C87-4D0A-91EB-BF5FEDC601A4/sdk/silverlight_sdk.exe
+3. If your application is using Silverlight, please download the Silverlight SDK version.
+copy the files to visual studio folder.
+Source:
+Source:
+<img width="463" alt="image" src="https://github.com/CAST-Extend/com.castsoftware.labs.dotnet.sixupgrade.helper/assets/43200244/80c4172b-34d7-422e-8c6e-8939c64aa5ca">
+
+
+Destination:
+![image](https://github.com/CAST-Extend/com.castsoftware.labs.dotnet.sixupgrade.helper/assets/43200244/d1822e05-bc87-4b39-97c3-c9114892688d)
+
+
 <a name="situation"></a>
 # In what situation should you install this extension?
 If AIP is used to Application discovery for .net to .net core migration, use this extension as an helper entity.
