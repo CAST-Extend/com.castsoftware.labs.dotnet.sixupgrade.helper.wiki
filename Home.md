@@ -55,9 +55,9 @@ https://visualstudio.microsoft.com/downloads/
 
 3. If your application is using Silverlight, please download the Silverlight SDK version.
 copy the files to visual studio folder.
+
 Source:
-Source:
-<img width="463" alt="image" src="https://github.com/CAST-Extend/com.castsoftware.labs.dotnet.sixupgrade.helper/assets/43200244/80c4172b-34d7-422e-8c6e-8939c64aa5ca">
+![image](https://github.com/CAST-Extend/com.castsoftware.labs.dotnet.sixupgrade.helper/assets/43200244/80c4172b-34d7-422e-8c6e-8939c64aa5ca")
 
 
 Destination:
