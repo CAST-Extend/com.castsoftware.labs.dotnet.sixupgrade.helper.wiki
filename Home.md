@@ -63,6 +63,12 @@ Source:
 Destination:
 ![image](https://github.com/CAST-Extend/com.castsoftware.labs.dotnet.sixupgrade.helper/assets/43200244/d1822e05-bc87-4b39-97c3-c9114892688d)
 
+4. all the following workloads must be installed while installing Visual studio.
+
+![image](https://github.com/CAST-Extend/com.castsoftware.labs.dotnet.sixupgrade.helper/assets/43200244/fbdaa676-e9a9-4461-987a-c066179674d8)
+
+![image](https://github.com/CAST-Extend/com.castsoftware.labs.dotnet.sixupgrade.helper/assets/43200244/2fac4a47-3bee-4cfa-9648-c0051353709a)
+
 
 <a name="situation"></a>
 # In what situation should you install this extension?
