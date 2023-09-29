@@ -225,3 +225,5 @@ None
 * extension analyzes csproj/vbproj instead of sln since test projects are excluded during DMT process.
 ## Version 1.0.11 Release Notes
 Remove debugging statements
+## Version 1.0.12 Release Notes
+Fixes long path issue
