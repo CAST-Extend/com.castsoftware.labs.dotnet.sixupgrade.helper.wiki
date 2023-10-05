@@ -227,3 +227,5 @@ None
 Remove debugging statements
 ## Version 1.0.12 Release Notes
 Fixes long path issue
+## Version 1.0.13 Release Notes
+supports VBPROJ files
