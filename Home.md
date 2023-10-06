@@ -229,3 +229,5 @@ Remove debugging statements
 Fixes long path issue
 ## Version 1.0.13 Release Notes
 supports VBPROJ files
+## Version 1.0.14 Release Notes
+Fixed issue with finding references of namespace in source files
