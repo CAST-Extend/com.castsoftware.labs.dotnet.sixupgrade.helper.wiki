@@ -231,3 +231,5 @@ Fixes long path issue
 supports VBPROJ files
 ## Version 1.0.14 Release Notes
 Fixed issue with finding references of namespace in source files
+## Version 1.0.15 Release Notes
+Tool now executes the latest version of upgrade-assistant tool
