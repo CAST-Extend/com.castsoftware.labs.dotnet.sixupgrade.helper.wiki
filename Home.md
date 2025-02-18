@@ -59,7 +59,7 @@ copy the files to visual studio folder.
 Source:
 ![image](https://github.com/CAST-Extend/com.castsoftware.labs.dotnet.sixupgrade.helper/assets/43200244/80c4172b-34d7-422e-8c6e-8939c64aa5ca")
 
-![image](https://github.com/CAST-Extend/com.castsoftware.labs.dotnet.sixupgrade.helper/blob/main/Screenshot%202025-02-18%20104528.jpg")
+![image](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.dotnet.sixupgrade.helper/refs/heads/main/Screenshot%202025-02-18%20104528.jpg")
 
 Destination:
 ![image](https://github.com/CAST-Extend/com.castsoftware.labs.dotnet.sixupgrade.helper/assets/43200244/d1822e05-bc87-4b39-97c3-c9114892688d)
