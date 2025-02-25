@@ -69,6 +69,7 @@ Destination:
 
 Source: https://api.nuget.org/v3/index.json
 
+![image](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.dotnet.sixupgrade.helper/refs/heads/main/leQSg.png)
 
 <a name="situation"></a>
 # In what situation should you install this extension?
