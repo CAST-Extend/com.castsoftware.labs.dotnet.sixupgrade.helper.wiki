@@ -26,9 +26,9 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This extension is an Helper for the .net to .net Six migration projects in order to determine which methods in the .net project are not compatible
-during .net to .net Six migration.
-This extension creates Report by scanning the source code aganist Microsoft Dotnet Six Upgrade Assistant Tool.
+This extension is an Helper for the .net to .net  migration projects in order to determine which methods in the .net project are not compatible
+during .net upgrade.
+This extension creates Report by scanning the source code aganist Microsoft Dotnet Upgrade Assistant Tool.
 
 https://dotnet.microsoft.com/en-us/platform/upgrade-assistant
 
@@ -40,15 +40,9 @@ Use Cases:
 Extension Generates report with following details
 ![Supported](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.dotnet.sixupgrade.helper/main/Capture2.JPG)
 
-
-Following properties are added to .net objects.
-dotnetsix_upgrade_assistant_message
-
-This contains Rule ID + Message Description + Start line.
-
 PRE REQUISITES:
-1. Install .net  6
-https://dotnet.microsoft.com/en-us/download/dotnet/6.0
+1. Install .net  latest version
+https://dotnet.microsoft.com/en-us/download/dotnet/
 
 2. Install visual studio
 https://visualstudio.microsoft.com/downloads/
@@ -68,6 +62,12 @@ Destination:
 ![image](https://github.com/CAST-Extend/com.castsoftware.labs.dotnet.sixupgrade.helper/assets/43200244/fbdaa676-e9a9-4461-987a-c066179674d8)
 
 ![image](https://github.com/CAST-Extend/com.castsoftware.labs.dotnet.sixupgrade.helper/assets/43200244/2fac4a47-3bee-4cfa-9648-c0051353709a)
+
+5. open visual studio, continue without repository, click on Tools > Nuget Package Manager > Package Manager Settings.
+
+ Install the nuget.org as package source and then 'Clear All Nuget Cache(s)' and then restore the packages. The error will go away.
+
+Source: https://api.nuget.org/v3/index.json
 
 
 <a name="situation"></a>
@@ -105,9 +105,9 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 <a name="configuration"></a>
 # Configuration instructions
 
-1. Install .net core runtime 6
+1. Install .net latest version
 
-https://dotnet.microsoft.com/en-us/download/dotnet/6.0
+https://dotnet.microsoft.com/en-us/download/dotnet
 
 2. Install visual studio
 https://visualstudio.microsoft.com/downloads/
@@ -181,8 +181,7 @@ None
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
 
-![Supported](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.dotnet.sixupgrade.helper/main/Object%20Property.JPG)
-
+None 
 <a name="rules"></a>
 ## List of quality rules
 none
@@ -233,3 +232,5 @@ supports VBPROJ files
 Fixed issue with finding references of namespace in source files
 ## Version 1.0.15 Release Notes
 Tool now executes the latest version of upgrade-assistant tool
+## Version 1.0.1 6Release Notes
+Tool now executes the latest version of upgrade-assistant tool. Only CSV is created.
