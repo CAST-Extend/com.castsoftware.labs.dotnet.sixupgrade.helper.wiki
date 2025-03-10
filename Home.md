@@ -235,3 +235,5 @@ Fixed issue with finding references of namespace in source files
 Tool now executes the latest version of upgrade-assistant tool
 ## Version 1.0.17 Release Notes
 Tool now executes the latest version of upgrade-assistant tool. Only CSV is created.
+## Version 1.0.18 Release Notes
+* Fixed a bug
