@@ -65,7 +65,7 @@ Destination:
 
 5. open visual studio, continue without repository, click on Tools > Nuget Package Manager > Package Manager Settings.
 
- Install the nuget.org as package source and then 'Clear All Nuget Cache(s)' and then restore the packages. The error will go away.
+ Install the nuget.org as package source and then 'Clear All Nuget Cache(s)' and then restore the packages. 
 
 Source: https://api.nuget.org/v3/index.json
 
